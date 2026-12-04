@@ -20,6 +20,7 @@
 
 | 项目名称 | 简介与解决的痛点 | 适用场景 |
 | :--- | :--- | :--- |
+| **[TikTok佩奇专用 (TikTok Peiqi Assistant)](https://github.com/hongsheng319/tiktok-peiqi-assistant)** | 安卓真机桌面端自动化运营与养号工具：评论区精准点赞 / 进主页按权重互动 / 行业关键词轮巡 + 广告与蓝勾号自动跳过 + 红心像素防吞赞熔断 + 纯刷视频养号穿插 + 三大一键预设 | 外贸 B2B、工厂出海、跨境电商、独立站引流 |
 | **[跨境聊天翻译助手 (Cross-Border Chat Translator)](https://github.com/hongsheng319/cross-border-chat-translator)** | WhatsApp / TikTok / Facebook 多开工作台 + 原生双向实时翻译（含图片配文翻译）+ 本地加密客户 CRM + 自带 Key 直连模型与测速对比，提供 Windows 免安装便携版 | 跨境电商、外贸业务员、海外私域运营 |
 | **[Muse.ai 快捷通话悬浮助手 (Muse Quick Call)](https://github.com/hongsheng319/muse-quick-call)** | Chrome 扩展 + Windows 桌面永久置顶无边框小窗 + 跨软件全局快捷键一键开启/挂断/静音通话 + 免 F12 点选校准 | 高频使用 Muse.ai 语音通话的效率玩家 |
 
